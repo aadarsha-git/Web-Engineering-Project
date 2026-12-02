@@ -86,14 +86,13 @@ Screenshots live in [`docs/`](./docs/):
 
 | File | Shows |
 | --- | --- |
-| `home.png` | Home route |
-| `users.png` | Users route with persisted search |
-| `user-detail.png` | `/users/:id` loaded through the data-router loader |
-| `theme-light.png` | Light theme |
-| `theme-dark.png` | Dark theme after the toggle |
-| `protected-redirect.png` | Signed-out `/profile` redirect to `/login` |
-| `not-found.png` | 404 route |
-| `user-not-found.png` | Loader 404 for an unknown user id |
+| `01-home-light.png` | Home route in light theme |
+| `02-users-dark.png` | Users route in dark theme, with persisted search |
+| `03-user-detail-dark.png` | `/users/:id` loaded through the data-router loader |
+| `04-protected-redirect.png` | Signed-out `/profile` redirect to `/login` |
+| `05-profile-signed-in.png` | Protected profile page after signing in |
+
+Additional captures from the automated run: `home.png`, `users.png`, `user-detail.png`, `theme-light.png`, `theme-dark.png`, `protected-redirect.png`, `not-found.png`, and `user-not-found.png` (loader 404).
 
 ## Notes and short answers
 
