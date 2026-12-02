@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Frontend Lab">
+  <defs>
+    <linearGradient id="brand" x1="10" y1="6" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9b9bff" />
+      <stop offset="1" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0b1020" />
+  <path d="M20 47V17h26v6H27v6h15v6H27v12h-7Z" fill="url(#brand)" />
+  <circle cx="47" cy="46" r="5" fill="#22d3ee" />
+</svg>
